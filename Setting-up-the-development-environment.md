@@ -1,4 +1,4 @@
-Dependencies that we will dive into other than the code:
+General steps:
 - Code
 - Node
 - Postgres
@@ -38,7 +38,7 @@ npx prisma db push
 
 ## AWS Credentials
 
-There are some features that require AWS access keys, namely ECS (password reset emails) and S3 (image storage).
+There are some features that require AWS access keys, namely ECS (password reset emails) and S3 (image storage). You can make changes elsewhere without the need of a key, but if you want to work on these features you will need one.
 
 For production use it is recommended to provide a key with very limited access, but for dev I would create a key that has full access to ECS and/or S3. Then add it to the `.env` file like so:
 
