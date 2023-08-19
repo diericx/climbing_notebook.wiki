@@ -8,9 +8,10 @@ Welcome to the Climbing Notebook wiki!
 
 ## Code
 - TODO: Design Overview
-  - TODO: Type safety when accepting prisma data in components
-  - TODO: Forms
-  - TODO: Redirections
+- TODO: Type safety when accepting prisma data in components
+- TODO: Forms
+- TODO: Redirections
+- TODO: Server side error handling (APIError)
 
 ## Ops
 - [Deployment](Deployment)
