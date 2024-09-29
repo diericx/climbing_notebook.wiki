@@ -21,7 +21,10 @@ After you have a local postgres server running, create the database and user
 
 ```psql
 CREATE ROLE climbingnotebook WITH PASSWORD 'password';
+alter role climbingnotebook with login;
 CREATE DATABASE cndb_development WITH OWNER=climbingnotebook;
+\c cndb_development
+CREATE EXTENSION citext;
 ```
 
 Then in the `.env` file add this field:
